@@ -1,0 +1,39 @@
+/* ===== Founder Section ===== */
+.founder-section {
+  position: relative;
+  padding: 100px 0;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+.founder-image {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, var(--bg-dark) 50%),
+    linear-gradient(0deg, var(--bg-dark) 0%, transparent 30%);
+  z-index: 0;
+}
+
+.founder-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.founder-content {
+  max-width: 550px;
+  margin-left: auto;
+}
+
+.founder-quote {
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 24px;
+}
+
+.founder-text {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}

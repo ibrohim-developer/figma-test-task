@@ -1,0 +1,89 @@
+/* ===== Steps Section ===== */
+.steps-section {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.steps-main-title {
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 700;
+  margin-bottom: 64px;
+}
+
+.steps-list {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.step-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  text-align: left;
+  padding: 32px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.step-left {
+  margin-right: 20%;
+}
+
+.step-right {
+  margin-left: 20%;
+}
+
+.step-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  background: var(--accent-dim);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-number-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.step-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.step-bg-number {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 140px;
+  font-weight: 900;
+  color: rgba(0, 212, 255, 0.06);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.step-right .step-bg-number {
+  right: auto;
+  left: -10px;
+}

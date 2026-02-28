@@ -1,0 +1,108 @@
+/* ===== Membership Section ===== */
+.membership-section {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.membership-desc {
+  color: var(--text-secondary);
+  font-size: 15px;
+  max-width: 600px;
+  margin: 0 auto 48px;
+  line-height: 1.7;
+}
+
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tier-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.tier-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.tier-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tier-name {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.tier-level {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+}
+
+.tier-features {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.tier-features li {
+  font-size: 12px;
+  padding: 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tier-features li.included {
+  color: var(--text-secondary);
+}
+
+.tier-features li.excluded {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.check {
+  color: var(--accent);
+  font-size: 12px;
+  min-width: 16px;
+}
+
+.cross {
+  color: #ff4466;
+  font-size: 12px;
+  min-width: 16px;
+}
+
+.btn-tier {
+  width: 100%;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 13px;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: all 0.3s ease;
+}
+
+.btn-tier:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

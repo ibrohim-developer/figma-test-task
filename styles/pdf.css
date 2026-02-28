@@ -1,0 +1,19 @@
+/* ===== PDF Section ===== */
+.pdf-section {
+  padding: 80px 0;
+  text-align: center;
+  background: var(--bg-darker);
+  border-top: 1px solid var(--border-color);
+}
+
+.pdf-title {
+  font-size: clamp(26px, 2.5vw, 34px);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pdf-desc {
+  color: var(--text-secondary);
+  font-size: 15px;
+  margin-bottom: 32px;
+}

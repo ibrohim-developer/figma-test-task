@@ -1,0 +1,55 @@
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .tiers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .step-left,
+  .step-right {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .tiers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .step-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .step-bg-number {
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+
+  .step-right .step-bg-number {
+    left: auto;
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+
+  .founder-content {
+    margin-left: 0;
+  }
+}
